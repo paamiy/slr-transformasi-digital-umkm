@@ -1,0 +1,151 @@
+{
+ "years": {
+  "2022": 50,
+  "2023": 88,
+  "2024": 130,
+  "2025": 223,
+  "2026": 383
+ },
+ "sources": {
+  "Sustainability": 40,
+  "Cogent Business & Management": 15,
+  "Journal of the International Council for Small Business": 14,
+  "Administrative Sciences": 10,
+  "Systems": 10,
+  "Edelweiss Applied Science and Technology": 10,
+  "International Journal For Multidisciplinary Research": 10,
+  "Business Strategy and the Environment": 9,
+  "Journal of Open Innovation Technology Market and Complexity": 9,
+  "World Journal of Advanced Research and Reviews": 9
+ },
+ "countries": [
+  [
+   "ID",
+   155
+  ],
+  [
+   "CN",
+   116
+  ],
+  [
+   "MY",
+   83
+  ],
+  [
+   "IN",
+   59
+  ],
+  [
+   "GB",
+   51
+  ],
+  [
+   "VN",
+   50
+  ],
+  [
+   "SA",
+   40
+  ],
+  [
+   "IT",
+   34
+  ],
+  [
+   "ES",
+   30
+  ],
+  [
+   "PK",
+   26
+  ],
+  [
+   "TH",
+   26
+  ],
+  [
+   "US",
+   24
+  ],
+  [
+   "AU",
+   24
+  ],
+  [
+   "FR",
+   22
+  ],
+  [
+   "JO",
+   20
+  ]
+ ],
+ "methods": {
+  "review": 99,
+  "kuantitatif": 550,
+  "kualitatif": 147,
+  "campuran": 58,
+  "gt": 2,
+  "dsr": 2,
+  "fsqca": 15
+ },
+ "qual_only": 89,
+ "quant_only": 492,
+ "theories": {
+  "Resource-Based View": 112,
+  "Dynamic capabilities": 254,
+  "TOE framework": 39,
+  "TAM/UTAUT": 26,
+  "Diffusion of innovation": 10,
+  "Knowledge-based view": 14,
+  "Absorptive capacity": 22,
+  "IT business value": 3,
+  "Contingency theory": 7,
+  "Institutional theory": 12,
+  "Stakeholder theory": 4
+ },
+ "themes": {
+  "Inovasi (produk/proses)": 99,
+  "Inovasi model bisnis": 41,
+  "Kapabilitas dinamis": 254,
+  "Agilitas organisasi": 61,
+  "Kapabilitas digital": 165,
+  "Orientasi kewirausahaan": 36,
+  "Pemasaran digital": 76,
+  "Manajemen pengetahuan / absorptive": 51,
+  "Rantai pasok / operasi": 191,
+  "Ketahanan (resilience)": 133,
+  "Keberlanjutan / ESG": 335,
+  "Kapabilitas TI/analitik data": 91,
+  "Kepemimpinan / dukungan manajemen": 101,
+  "Keuangan digital / fintech": 58,
+  "Kecerdasan artifisial": 136
+ },
+ "mediators": {
+  "Inovasi (produk/proses)": 45,
+  "Inovasi model bisnis": 19,
+  "Kapabilitas dinamis": 131,
+  "Agilitas organisasi": 27,
+  "Kapabilitas digital": 77,
+  "Orientasi kewirausahaan": 17,
+  "Pemasaran digital": 19,
+  "Manajemen pengetahuan / absorptive": 25,
+  "Rantai pasok / operasi": 60,
+  "Ketahanan (resilience)": 48,
+  "Keberlanjutan / ESG": 115,
+  "Kapabilitas TI/analitik data": 32,
+  "Kepemimpinan / dukungan manajemen": 44,
+  "Keuangan digital / fintech": 15,
+  "Kecerdasan artifisial": 48
+ },
+ "outcomes": {
+  "Kinerja keuangan": 99,
+  "Kinerja perusahaan (umum)": 520,
+  "Keunggulan bersaing": 91,
+  "Nilai bisnis / penciptaan nilai": 164,
+  "Kinerja keberlanjutan": 41,
+  "Kinerja inovasi": 13,
+  "Kinerja ekspor/internasional": 39
+ },
+ "N": 874
+}

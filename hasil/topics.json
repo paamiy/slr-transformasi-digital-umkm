@@ -1,0 +1,143 @@
+{
+ "names": [
+  "Adopsi teknologi dan penciptaan nilai",
+  "Pemasaran digital dan media sosial",
+  "Adopsi AI dan kesiapan organisasi",
+  "Literasi dan inklusi keuangan digital",
+  "Rantai pasok dan ketahanan",
+  "Kapabilitas dinamis dan kepemimpinan digital",
+  "Inovasi hijau dan keberlanjutan"
+ ],
+ "terms": {
+  "Adopsi teknologi dan penciptaan nilai": [
+   "value",
+   "technology",
+   "small",
+   "adoption",
+   "industry",
+   "technologies",
+   "creation",
+   "value creation"
+  ],
+  "Pemasaran digital dan media sosial": [
+   "marketing",
+   "digital marketing",
+   "media",
+   "social media",
+   "social",
+   "business performance",
+   "media marketing",
+   "customer"
+  ],
+  "Adopsi AI dan kesiapan organisasi": [
+   "ai",
+   "ai adoption",
+   "adoption",
+   "intelligence",
+   "artificial intelligence",
+   "artificial",
+   "intelligence ai",
+   "readiness"
+  ],
+  "Literasi dan inklusi keuangan digital": [
+   "financial",
+   "literacy",
+   "financial literacy",
+   "digital financial",
+   "women",
+   "fintech",
+   "finance",
+   "access"
+  ],
+  "Rantai pasok dan ketahanan": [
+   "supply",
+   "chain",
+   "supply chain",
+   "resilience",
+   "chain resilience",
+   "manufacturing",
+   "supply chains",
+   "chains"
+  ],
+  "Kapabilitas dinamis dan kepemimpinan digital": [
+   "capabilities",
+   "capability",
+   "innovation",
+   "dynamic",
+   "leadership",
+   "dynamic capabilities",
+   "organizational",
+   "digital capability"
+  ],
+  "Inovasi hijau dan keberlanjutan": [
+   "green",
+   "sustainability",
+   "sustainable",
+   "innovation",
+   "green innovation",
+   "circular",
+   "sustainable performance",
+   "practices"
+  ]
+ },
+ "counts": {
+  "Adopsi teknologi dan penciptaan nilai": 262,
+  "Kapabilitas dinamis dan kepemimpinan digital": 207,
+  "Inovasi hijau dan keberlanjutan": 103,
+  "Literasi dan inklusi keuangan digital": 94,
+  "Pemasaran digital dan media sosial": 84,
+  "Adopsi AI dan kesiapan organisasi": 73,
+  "Rantai pasok dan ketahanan": 51
+ },
+ "by_year": {
+  "Adopsi AI dan kesiapan organisasi": {
+   "2022": 1,
+   "2023": 1,
+   "2024": 6,
+   "2025": 16,
+   "2026": 49
+  },
+  "Adopsi teknologi dan penciptaan nilai": {
+   "2022": 26,
+   "2023": 38,
+   "2024": 45,
+   "2025": 72,
+   "2026": 81
+  },
+  "Inovasi hijau dan keberlanjutan": {
+   "2022": 4,
+   "2023": 3,
+   "2024": 8,
+   "2025": 28,
+   "2026": 60
+  },
+  "Kapabilitas dinamis dan kepemimpinan digital": {
+   "2022": 9,
+   "2023": 24,
+   "2024": 37,
+   "2025": 54,
+   "2026": 83
+  },
+  "Literasi dan inklusi keuangan digital": {
+   "2022": 2,
+   "2023": 10,
+   "2024": 4,
+   "2025": 24,
+   "2026": 54
+  },
+  "Pemasaran digital dan media sosial": {
+   "2022": 3,
+   "2023": 10,
+   "2024": 22,
+   "2025": 22,
+   "2026": 27
+  },
+  "Rantai pasok dan ketahanan": {
+   "2022": 5,
+   "2023": 2,
+   "2024": 8,
+   "2025": 7,
+   "2026": 29
+  }
+ }
+}
